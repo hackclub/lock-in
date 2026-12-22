@@ -1,24 +1,9 @@
-# README
+# LockIn
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+LockIn paired Hack Clubbers on calls to focus on a project together. It ran from March 2025 to December 2026 and is now a static archive page at [lockin.hackclub.com](https://lockin.hackclub.com).
 
-Things you may want to cover:
+The Rails app lives in the git history (last commit `3571a4d`).
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+```sh
+docker build -t lock-in . && docker run --rm -p 8080:8080 lock-in
+```
